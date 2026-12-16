@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/b3_project/part1/mlruns/235033977940275931/f4a1199874834d5cbc43262982dffe74/artifacts
+end_time: 1797422858466
+entry_point_name: ''
+experiment_id: '235033977940275931'
+lifecycle_stage: active
+run_id: f4a1199874834d5cbc43262982dffe74
+run_name: linear_regression_interaction
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797422851160
+status: 3
+tags: []
+user_id: root

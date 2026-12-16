@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/b3_project/part1/mlruns/235033977940275931/d72f4fd4a95d4efaba0fbb0a5d995062/artifacts
+end_time: 1797423935914
+entry_point_name: ''
+experiment_id: '235033977940275931'
+lifecycle_stage: active
+run_id: d72f4fd4a95d4efaba0fbb0a5d995062
+run_name: elasticnet_cv
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797423927952
+status: 3
+tags: []
+user_id: root

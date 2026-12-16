@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/b3_project/part1/mlruns/235033977940275931/40656962548440fb85a4cd45c3824bfe/artifacts
+end_time: 1797428723407
+entry_point_name: ''
+experiment_id: '235033977940275931'
+lifecycle_stage: active
+run_id: 40656962548440fb85a4cd45c3824bfe
+run_name: lasso_interaction_final
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797428715090
+status: 3
+tags: []
+user_id: root

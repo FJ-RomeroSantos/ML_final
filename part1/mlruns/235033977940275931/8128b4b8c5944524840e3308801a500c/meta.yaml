@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/b3_project/part1/mlruns/235033977940275931/8128b4b8c5944524840e3308801a500c/artifacts
+end_time: 1797428787066
+entry_point_name: ''
+experiment_id: '235033977940275931'
+lifecycle_stage: active
+run_id: 8128b4b8c5944524840e3308801a500c
+run_name: reference_gradient_boosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797428767803
+status: 3
+tags: []
+user_id: root

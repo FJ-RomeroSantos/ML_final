@@ -1,0 +1,24 @@
+artifact_path: file:///content/drive/MyDrive/b3_project/part1/mlruns/235033977940275931/models/m-21911637902b4d68b1dfe3a5a8868d90/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.18
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.6.1
+    skops_trusted_types:
+    - sklearn.compose._column_transformer._RemainderColsList
+mlflow_version: 3.18.1
+model_id: m-21911637902b4d68b1dfe3a5a8868d90
+model_size_bytes: 151256
+model_uuid: m-21911637902b4d68b1dfe3a5a8868d90
+prompts: null
+run_id: 669bdcd95209472aa8a999c46fbb3499
+utc_time_created: '2026-12-16 12:23:58.676695'
