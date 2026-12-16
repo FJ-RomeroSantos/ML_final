@@ -1,1 +1,11 @@
+## Data
+Dataset: BigMart Sales (train.csv), 8,523 rows, 12 columns. Target: `Item_Outlet_Sales`.
 
+Cleaning:
+- Missing values: `Item_Weight` (17.17%) filled with the median; `Outlet_Size` (28.28%) filled
+  with the mode of its `Outlet_Type`.
+- Duplicates: [N] removed.
+- `Item_Fat_Content`: 5 inconsistent labels merged into Low Fat / Regular.
+- `Item_Visibility` zeros ([N]) treated as missing and filled with the item mean.
+- Outliers: `Item_Visibility` capped at the IQR upper fence; `Item_Outlet_Sales` kept as is.
+- Dropped identifier columns `Item_Identifier` and `Outlet_Identifier`.
