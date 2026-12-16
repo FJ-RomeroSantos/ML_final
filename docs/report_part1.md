@@ -11,3 +11,12 @@ Cleaning:
   `Item_Outlet_Sales` has 186 (kept, since they are real sales and the target).
 - Dropped identifier columns `Item_Identifier` and `Outlet_Identifier`.
 - Final dataset: 8,523 rows, 10 columns, no missing values.
+
+## Preparation
+- Split: 80% train (6,818 rows) / 20% test (1,705 rows), `random_state=42`, done once and
+  reused by all models.
+- Encoding: `Outlet_Size` as ordinal (Small < Medium < High); the four other categorical
+  columns with one-hot encoding (`drop="first"`).
+- Scaling: `StandardScaler` on numeric columns, fitted on train only, inside a
+  `ColumnTransformer`.
+- Final feature matrix: 26 columns.
