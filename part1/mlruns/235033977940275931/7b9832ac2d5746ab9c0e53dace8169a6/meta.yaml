@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/b3_project/part1/mlruns/235033977940275931/7b9832ac2d5746ab9c0e53dace8169a6/artifacts
+end_time: 1797425846359
+entry_point_name: ''
+experiment_id: '235033977940275931'
+lifecycle_stage: active
+run_id: 7b9832ac2d5746ab9c0e53dace8169a6
+run_name: pca_regularized
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797425839479
+status: 3
+tags: []
+user_id: root

@@ -1,0 +1,10 @@
+artifact_location: file:///content/drive/MyDrive/b3_project/part1/mlruns/235033977940275931/models/m-f5baabf8a8aa4df9904e835c6f5ad7ad/artifacts
+creation_timestamp: 1797425640120
+experiment_id: '235033977940275931'
+last_updated_timestamp: 1797425649132
+model_id: m-f5baabf8a8aa4df9904e835c6f5ad7ad
+model_type: null
+name: model
+source_run_id: 93b2e91c4ce34ebc85c61983e9731417
+status: 2
+status_message: null

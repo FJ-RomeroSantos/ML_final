@@ -1,0 +1,14 @@
+artifact_uri: file:///content/drive/MyDrive/b3_project/part1/mlruns/235033977940275931/669bdcd95209472aa8a999c46fbb3499/artifacts
+end_time: 1797423845372
+entry_point_name: ''
+experiment_id: '235033977940275931'
+lifecycle_stage: active
+run_id: 669bdcd95209472aa8a999c46fbb3499
+run_name: ridge_cv
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797423836904
+status: 3
+tags: []
+user_id: root
