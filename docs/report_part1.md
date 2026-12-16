@@ -20,3 +20,11 @@ Cleaning:
 - Scaling: `StandardScaler` on numeric columns, fitted on train only, inside a
   `ColumnTransformer`.
 - Final feature matrix: 26 columns.
+
+## Regularized models
+Ridge, Lasso and ElasticNet were tuned by 5-fold cross-validation on the train set only
+(alpha from 1e-3 to 1e3; ElasticNet also `l1_ratio` in 0.1, 0.5, 0.9). Selected values:
+Ridge alpha = 1.0, Lasso alpha = 3.16, ElasticNet alpha = 0.0032 with l1_ratio = 0.9.
+Lasso had the lowest CV RMSE (1146.99) and is used in the following experiments.
+Test R2 is 0.578 to 0.579 for all three, the same as the base model (0.578): regularization
+did not improve predictions. Lasso removed 13 coefficients, all `Item_Type` categories.
