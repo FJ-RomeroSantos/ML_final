@@ -7,6 +7,7 @@ Cleaning:
 - Duplicates: none found.
 - `Item_Fat_Content`: 5 inconsistent labels merged into Low Fat / Regular.
 - `Item_Visibility`: 526 zeros treated as missing and filled with the item mean.
-- Outliers: `Item_Visibility` capped at the IQR upper fence; `Item_Outlet_Sales` kept as is.
+- Outliers (IQR rule): `Item_Visibility` had 144 and was capped at the upper fence;
+  `Item_Outlet_Sales` has 186 (kept, since they are real sales and the target).
 - Dropped identifier columns `Item_Identifier` and `Outlet_Identifier`.
 - Final dataset: 8,523 rows, 10 columns, no missing values.
