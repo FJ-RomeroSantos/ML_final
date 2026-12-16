@@ -1,0 +1,14 @@
+artifact_uri: ./mlruns/235033977940275931/c806def3f00048eda248539e5522be4c/artifacts
+end_time: 1797428672681
+entry_point_name: ''
+experiment_id: '235033977940275931'
+lifecycle_stage: active
+run_id: c806def3f00048eda248539e5522be4c
+run_name: lr_interaction_leakfree
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797428655573
+status: 3
+tags: []
+user_id: root

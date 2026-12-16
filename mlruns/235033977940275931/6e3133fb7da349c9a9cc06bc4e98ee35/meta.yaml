@@ -1,0 +1,14 @@
+artifact_uri: ./mlruns/235033977940275931/6e3133fb7da349c9a9cc06bc4e98ee35/artifacts
+end_time: 1797423887382
+entry_point_name: ''
+experiment_id: '235033977940275931'
+lifecycle_stage: active
+run_id: 6e3133fb7da349c9a9cc06bc4e98ee35
+run_name: lasso_cv
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797423880505
+status: 3
+tags: []
+user_id: root

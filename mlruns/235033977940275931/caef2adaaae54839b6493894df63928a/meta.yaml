@@ -1,0 +1,14 @@
+artifact_uri: ./mlruns/235033977940275931/caef2adaaae54839b6493894df63928a/artifacts
+end_time: 1797425708936
+entry_point_name: ''
+experiment_id: '235033977940275931'
+lifecycle_stage: active
+run_id: caef2adaaae54839b6493894df63928a
+run_name: pca_ncomp_cv_search
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797425708513
+status: 3
+tags: []
+user_id: root

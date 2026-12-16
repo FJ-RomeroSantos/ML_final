@@ -1,0 +1,14 @@
+artifact_uri: ./mlruns/235033977940275931/e707e2eda8c6442e879199d2f38fc631/artifacts
+end_time: 1797428738851
+entry_point_name: ''
+experiment_id: '235033977940275931'
+lifecycle_stage: active
+run_id: e707e2eda8c6442e879199d2f38fc631
+run_name: reference_gradient_boosting
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797428735111
+status: 4
+tags: []
+user_id: root

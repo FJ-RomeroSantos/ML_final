@@ -1,0 +1,15 @@
+artifact_uri: ./mlruns/235033977940275931/f81cfcd3bfcf4e2991710867660fe514/artifacts
+deleted_time: 1797425977662
+end_time: 1797424980302
+entry_point_name: ''
+experiment_id: '235033977940275931'
+lifecycle_stage: deleted
+run_id: f81cfcd3bfcf4e2991710867660fe514
+run_name: pca_ncomp_cv_search
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797424977719
+status: 3
+tags: []
+user_id: root

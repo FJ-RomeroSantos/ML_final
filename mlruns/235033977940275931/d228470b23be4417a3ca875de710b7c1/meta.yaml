@@ -1,0 +1,14 @@
+artifact_uri: ./mlruns/235033977940275931/d228470b23be4417a3ca875de710b7c1/artifacts
+end_time: 1797426889313
+entry_point_name: ''
+experiment_id: '235033977940275931'
+lifecycle_stage: active
+run_id: d228470b23be4417a3ca875de710b7c1
+run_name: coefficients_comparison
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797426887967
+status: 3
+tags: []
+user_id: root

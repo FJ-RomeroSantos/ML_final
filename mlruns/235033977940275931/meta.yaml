@@ -1,0 +1,9 @@
+artifact_location: ./mlruns/235033977940275931
+creation_time: 1797421770427
+effective_trace_archival_retention: null
+experiment_id: '235033977940275931'
+last_update_time: 1797421770427
+lifecycle_stage: active
+name: part1_regression_pca
+trace_location: null
+workspace: default
