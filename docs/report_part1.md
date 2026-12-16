@@ -28,3 +28,11 @@ Ridge alpha = 1.0, Lasso alpha = 3.16, ElasticNet alpha = 0.0032 with l1_ratio =
 Lasso had the lowest CV RMSE (1146.99) and is used in the following experiments.
 Test R2 is 0.578 to 0.579 for all three, the same as the base model (0.578): regularization
 did not improve predictions. Lasso removed 13 coefficients, all `Item_Type` categories.
+
+## PCA
+PCA was fitted on the preprocessed train set (26 features). The cumulative explained variance
+reaches 90% with 10 components, 95% with 14 and 99% with 21. The number of components was
+chosen by 5-fold CV on the train set (PCA + LinearRegression): CV RMSE was 1393 with 5
+components, 1305 with 14, 1170 with 21 and 1149 with all 26. We use 21 components (99% of the
+variance), the lowest CV RMSE among the options that reduce dimension. Fewer components lose
+information: PCA ranks directions by variance, not by usefulness for predicting sales.
