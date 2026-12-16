@@ -1,0 +1,16 @@
+﻿artifact_uri: ./mlruns/652678100244920437/753fae8b46184620a6e82e0445efd737/artifacts
+end_time: 1797420262463
+entry_point_name: ''
+experiment_id: '652678100244920437'
+lifecycle_stage: active
+run_id: 753fae8b46184620a6e82e0445efd737
+run_name: DBSCAN_eps_2.0_min_15
+run_uuid: 753fae8b46184620a6e82e0445efd737
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797420262414
+status: 3
+tags: []
+user_id: root
+

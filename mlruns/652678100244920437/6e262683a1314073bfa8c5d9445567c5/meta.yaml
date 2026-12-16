@@ -1,0 +1,16 @@
+﻿artifact_uri: ./mlruns/652678100244920437/6e262683a1314073bfa8c5d9445567c5/artifacts
+end_time: 1797419307919
+entry_point_name: ''
+experiment_id: '652678100244920437'
+lifecycle_stage: active
+run_id: 6e262683a1314073bfa8c5d9445567c5
+run_name: KMeans_k_3
+run_uuid: 6e262683a1314073bfa8c5d9445567c5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797419307843
+status: 3
+tags: []
+user_id: root
+

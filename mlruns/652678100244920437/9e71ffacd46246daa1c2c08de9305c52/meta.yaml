@@ -1,0 +1,16 @@
+﻿artifact_uri: ./mlruns/652678100244920437/9e71ffacd46246daa1c2c08de9305c52/artifacts
+end_time: 1797419969728
+entry_point_name: ''
+experiment_id: '652678100244920437'
+lifecycle_stage: active
+run_id: 9e71ffacd46246daa1c2c08de9305c52
+run_name: DBSCAN_k_distance
+run_uuid: 9e71ffacd46246daa1c2c08de9305c52
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797419969712
+status: 3
+tags: []
+user_id: root
+

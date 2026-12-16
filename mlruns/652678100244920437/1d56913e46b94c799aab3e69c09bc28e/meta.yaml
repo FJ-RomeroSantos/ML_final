@@ -1,0 +1,16 @@
+﻿artifact_uri: ./mlruns/652678100244920437/1d56913e46b94c799aab3e69c09bc28e/artifacts
+end_time: 1797420243449
+entry_point_name: ''
+experiment_id: '652678100244920437'
+lifecycle_stage: active
+run_id: 1d56913e46b94c799aab3e69c09bc28e
+run_name: KMeans_selection_curves
+run_uuid: 1d56913e46b94c799aab3e69c09bc28e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797420243390
+status: 3
+tags: []
+user_id: root
+

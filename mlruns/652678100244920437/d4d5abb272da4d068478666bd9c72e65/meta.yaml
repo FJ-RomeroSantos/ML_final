@@ -1,0 +1,16 @@
+﻿artifact_uri: ./mlruns/652678100244920437/d4d5abb272da4d068478666bd9c72e65/artifacts
+end_time: 1797419639789
+entry_point_name: ''
+experiment_id: '652678100244920437'
+lifecycle_stage: active
+run_id: d4d5abb272da4d068478666bd9c72e65
+run_name: GMM_k_6
+run_uuid: d4d5abb272da4d068478666bd9c72e65
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797419638249
+status: 3
+tags: []
+user_id: root
+

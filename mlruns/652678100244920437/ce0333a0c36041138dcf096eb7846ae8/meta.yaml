@@ -1,0 +1,16 @@
+﻿artifact_uri: ./mlruns/652678100244920437/ce0333a0c36041138dcf096eb7846ae8/artifacts
+end_time: 1797420257641
+entry_point_name: ''
+experiment_id: '652678100244920437'
+lifecycle_stage: active
+run_id: ce0333a0c36041138dcf096eb7846ae8
+run_name: GMM_selection_curves
+run_uuid: ce0333a0c36041138dcf096eb7846ae8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797420257618
+status: 3
+tags: []
+user_id: root
+

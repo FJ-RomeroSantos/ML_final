@@ -1,0 +1,16 @@
+﻿artifact_uri: ./mlruns/652678100244920437/661d4834a9a94610bb9a1e1c16524e1e/artifacts
+end_time: 1797420725751
+entry_point_name: ''
+experiment_id: '652678100244920437'
+lifecycle_stage: active
+run_id: 661d4834a9a94610bb9a1e1c16524e1e
+run_name: Clustering_agreement_ARI
+run_uuid: 661d4834a9a94610bb9a1e1c16524e1e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797420725725
+status: 3
+tags: []
+user_id: root
+

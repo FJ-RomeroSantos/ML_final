@@ -1,0 +1,16 @@
+﻿artifact_uri: ./mlruns/652678100244920437/38c97330c5c44edd9124ed3edfac861f/artifacts
+end_time: 1797421808206
+entry_point_name: ''
+experiment_id: '652678100244920437'
+lifecycle_stage: active
+run_id: 38c97330c5c44edd9124ed3edfac861f
+run_name: Clustering_3D_visualizations
+run_uuid: 38c97330c5c44edd9124ed3edfac861f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797421808173
+status: 3
+tags: []
+user_id: root
+

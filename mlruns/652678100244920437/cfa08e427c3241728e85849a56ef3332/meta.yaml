@@ -1,0 +1,16 @@
+﻿artifact_uri: ./mlruns/652678100244920437/cfa08e427c3241728e85849a56ef3332/artifacts
+end_time: 1797422078416
+entry_point_name: ''
+experiment_id: '652678100244920437'
+lifecycle_stage: active
+run_id: cfa08e427c3241728e85849a56ef3332
+run_name: Customer_cluster_profiles
+run_uuid: cfa08e427c3241728e85849a56ef3332
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797422078402
+status: 3
+tags: []
+user_id: root
+
