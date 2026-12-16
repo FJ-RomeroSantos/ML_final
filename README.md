@@ -199,7 +199,6 @@ Environment-specific dataset paths and tracking configurations may require adjus
 - [Part II — Clustering Notebook](part2/Part2_Clustering.ipynb)
 - [MLflow Experiment Records](mlruns/)
 - [Final Report — PDF](report.pdf)
-- [Final Report — Markdown](report.md)
 - [Final Presentation — PowerPoint](presentation.pptx)
 - [Project Dependencies](requirements.txt)
 
